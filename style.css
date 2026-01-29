@@ -1,0 +1,171 @@
+*{
+    /* background-color: rgb(68, 245, 245); */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+img{
+    width: 20%;
+    height: 35px;
+ 
+}
+.container .header nav{
+    display:flex;
+    height: 20%;
+    /* width: 98%; */
+    border: 2px solid brown;
+    background-color: rgb(230, 223, 214);
+}
+ nav li{
+     list-style: none; 
+     padding: 2px;
+     height: 35px;
+     width: 45px;
+    /* background-color: blueviolet;  */
+   
+  
+}
+/* i{
+     height: 5px;
+    width: 5px; 
+} */
+nav li a{
+    font-size: 5px;
+    text-decoration: none;
+    background-image: image(url"../Asset/books title.jpg");
+   
+}
+.item img{
+    width: 100%;
+    height: 55%;
+    padding: 2px 2px;
+}
+ /* css for support page */
+
+.supportbox{
+    display: inline-flex;
+}
+.Que{
+    width: 50%;
+    background-color: antiquewhite;
+}
+.formdata{
+    width: 45%;
+    background-color: rgb(46, 228, 228);
+}
+.formdata input{
+    width: 75%;
+    height: 13px;
+    /* height: 2%; */
+    margin-top: 10px;
+
+
+}
+.Que  ol li{
+    width: 70%;
+    height: 100px;
+    /* background-color: rgb(160, 235, 235); */
+}
+/* .support{
+    /* width: 40%; */
+    /* text-align:left;
+    font-size:smaller;
+} */ 
+ .ques p{
+    display: inline;
+ }
+ .ques li{
+    font-size: x-small;
+ }
+.support{
+    text-align: left;
+    width: 20%;
+    font-size: 7px;
+    padding-left: 6px 2px;
+    display: flex;
+
+
+}
+dl dt dd{
+    display: inline-flex;
+    text-align: right;
+    width:45%;
+    height: 13px;
+    /* text-align: right;*/
+} 
+/* css for about page */
+.aboutdata{
+    margin: 20px 20px;
+    padding: 40px;
+    background-color: antiquewhite;
+    width: 90%;
+    height: 70vh;
+}
+.aboutdata p{
+    padding: 20px;
+    height: 20px;
+    font-weight: bolder;
+}
+/* css for services page */
+.servicedata h1{
+    /* margin: 30px; */
+   text-align: center;
+}
+.servicedata{
+    display: flex;
+    flex-wrap: wrap;
+    height:1200px;
+    
+}
+.servicedata .box{
+     /* margin-top: 2px;  */
+    width: 25%;
+    height: 200px;
+   margin: 10px 10px ;
+    background-color: brown;
+    color: white;
+}
+.servicedata .box .title{
+    text-align: center;
+    margin-top: 3px;
+}
+.servicedata .box .data{
+    padding: 5px;
+}
+.servicedata .box button{
+     margin-left: 100px; 
+    
+}
+/* css for career page */
+.career{
+    background-color: rgb(104, 243, 243);
+    /* display: flex;
+    flex-wrap: wrap; */
+}
+/* 
+Alumini page */
+h1{
+   text-align: center;
+}
+
+.data2 .boxes {
+   
+    margin: 10px 1px;
+    height: 260px;
+    width: 240px;
+    background-color:rgb(238, 136, 247);
+    border:2px solid rgb(169, 205, 244);
+}
+.data2{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.data2 img{
+    height: 40px;
+    width: 20px;
+    border: 2px solid gray;
+    border-radius: 50%;
+    margin-left: 50px;
+}
+.data2 .content{
+    font-size: smaller;
+}
